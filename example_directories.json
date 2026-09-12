@@ -161,5 +161,15 @@
     "category": "Software Deals",
     "requires_approval": true,
     "estimated_approval_time": "2-4 weeks"
+  },
+  {
+    "name": "SaaSCity",
+    "url": "https://saascity.io",
+    "submission_url": "https://saascity.io/submit",
+    "status": "active",
+    "domain_authority": 64,
+    "category": "SaaS Directory",
+    "requires_approval": true,
+    "estimated_approval_time": "24 hours"
   }
 ]
