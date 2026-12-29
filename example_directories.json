@@ -171,5 +171,15 @@
     "category": "SaaS Directory",
     "requires_approval": true,
     "estimated_approval_time": "24 hours"
+  },
+  {
+    "name": "RankInPublic",
+    "url": "https://rankinpublic.xyz",
+    "submission_url": "https://rankinpublic.xyz/api/agent/submit",
+    "status": "active",
+    "domain_authority": 92,
+    "category": "Tech Discovery",
+    "requires_approval": true,
+    "estimated_approval_time": "24 hours"
   }
 ]
